@@ -1,0 +1,5 @@
+Matemáticas: 85
+Historia: 90
+Ciencias: 78
+Inglés: 92
+Arte: 88

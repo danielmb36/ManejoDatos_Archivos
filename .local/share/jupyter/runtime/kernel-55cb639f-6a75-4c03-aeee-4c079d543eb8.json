@@ -1,0 +1,13 @@
+{
+  "shell_port": 45875,
+  "iopub_port": 39293,
+  "stdin_port": 50985,
+  "control_port": 56405,
+  "hb_port": 43381,
+  "ip": "127.0.0.1",
+  "key": "49072959-f47d93f41c2714debf65d83e",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/03_AlgoritmosBusqueda/01_BusquedaSecuencial/01_BusquedaSecuencial.ipynb"
+}

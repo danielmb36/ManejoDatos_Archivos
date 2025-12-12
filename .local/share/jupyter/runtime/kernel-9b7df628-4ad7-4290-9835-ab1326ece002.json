@@ -1,0 +1,13 @@
+{
+  "shell_port": 59807,
+  "iopub_port": 39267,
+  "stdin_port": 60261,
+  "control_port": 38703,
+  "hb_port": 39971,
+  "ip": "127.0.0.1",
+  "key": "942a89be-56b2e460b27be055c024e6d6",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/04_HilosDeEjecucion.ipynb"
+}

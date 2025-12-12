@@ -1,0 +1,13 @@
+{
+  "shell_port": 41735,
+  "iopub_port": 40147,
+  "stdin_port": 42269,
+  "control_port": 50645,
+  "hb_port": 51135,
+  "ip": "127.0.0.1",
+  "key": "ddab8a4e-b6d4c32fc2490b8ca685cfc4",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI respaldo 2/03_AlgoritmosBusqueda/04_ArbolesBinariosBusqueda/02_ArbolesBinariosBusqueda.ipynb"
+}

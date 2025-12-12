@@ -1,0 +1,13 @@
+{
+  "shell_port": 36467,
+  "iopub_port": 37897,
+  "stdin_port": 49181,
+  "control_port": 36243,
+  "hb_port": 37183,
+  "ip": "127.0.0.1",
+  "key": "f77d130e-1365e55ef5aca8989a060f7b",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/02_AlgoritmosOrdenamiento/01_Ordenamientos/02_Ordenamientos.ipynb"
+}

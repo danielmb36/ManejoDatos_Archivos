@@ -1,0 +1,13 @@
+{
+  "shell_port": 49107,
+  "iopub_port": 38791,
+  "stdin_port": 46553,
+  "control_port": 55647,
+  "hb_port": 38717,
+  "ip": "127.0.0.1",
+  "key": "702226ad-abe819bdc3aca0b780234bb0",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/eMeBe notas/PROYECTO.ipynb"
+}

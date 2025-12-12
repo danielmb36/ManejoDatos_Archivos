@@ -1,0 +1,13 @@
+{
+  "shell_port": 54857,
+  "iopub_port": 51037,
+  "stdin_port": 35817,
+  "control_port": 37947,
+  "hb_port": 51497,
+  "ip": "127.0.0.1",
+  "key": "2e3f9eb2-c5660ff4a435d493b2177a2e",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/05_Envoltorios.ipynb"
+}

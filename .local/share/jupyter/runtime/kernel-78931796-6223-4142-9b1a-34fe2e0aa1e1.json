@@ -1,0 +1,13 @@
+{
+  "shell_port": 38831,
+  "iopub_port": 39039,
+  "stdin_port": 53611,
+  "control_port": 38545,
+  "hb_port": 58341,
+  "ip": "127.0.0.1",
+  "key": "bdeba277-f3846a81484078e330d802cc",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/00_Introduccion/01_Introduccion.ipynb"
+}

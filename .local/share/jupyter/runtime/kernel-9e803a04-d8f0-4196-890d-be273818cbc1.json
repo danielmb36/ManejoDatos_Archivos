@@ -1,0 +1,13 @@
+{
+  "shell_port": 52021,
+  "iopub_port": 43009,
+  "stdin_port": 35845,
+  "control_port": 49775,
+  "hb_port": 41719,
+  "ip": "127.0.0.1",
+  "key": "1b8b3614-68edf1c5d805cfdcf2c074b2",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/05_BasesDeDatos/05_Consultas.ipynb"
+}

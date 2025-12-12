@@ -1,0 +1,13 @@
+{
+  "shell_port": 49901,
+  "iopub_port": 54283,
+  "stdin_port": 39021,
+  "control_port": 45715,
+  "hb_port": 57501,
+  "ip": "127.0.0.1",
+  "key": "7204549e-f15df94706d649774eee22f2",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/08_TeoriaColas.ipynb"
+}

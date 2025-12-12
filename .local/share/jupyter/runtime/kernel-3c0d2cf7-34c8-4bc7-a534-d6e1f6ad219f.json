@@ -1,0 +1,13 @@
+{
+  "shell_port": 34693,
+  "iopub_port": 57247,
+  "stdin_port": 45399,
+  "control_port": 45225,
+  "hb_port": 40017,
+  "ip": "127.0.0.1",
+  "key": "54edf90f-f6d51c67fdf2dcd7346d00c4",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/Parcial3MDTeoPra/Parcial3MDTeoPra.ipynb"
+}

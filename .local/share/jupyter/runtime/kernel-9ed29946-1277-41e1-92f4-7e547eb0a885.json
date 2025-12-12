@@ -1,0 +1,13 @@
+{
+  "shell_port": 44269,
+  "iopub_port": 33275,
+  "stdin_port": 34891,
+  "control_port": 58699,
+  "hb_port": 34749,
+  "ip": "127.0.0.1",
+  "key": "a4c7d8f3-66a1d5f020d152805b7a832f",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/Introduccion/Listas.ipynb"
+}

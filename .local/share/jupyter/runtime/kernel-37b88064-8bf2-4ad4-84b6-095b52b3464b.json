@@ -1,0 +1,13 @@
+{
+  "shell_port": 36023,
+  "iopub_port": 60377,
+  "stdin_port": 51369,
+  "control_port": 48563,
+  "hb_port": 58685,
+  "ip": "127.0.0.1",
+  "key": "cd11d713-df8154bcb1e77b762d623e53",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/03_AlgoritmosBusqueda/03_BusquedaDePatrones/02_BusquedaDePatrones/01_BusquedaDePatrones.ipynb"
+}

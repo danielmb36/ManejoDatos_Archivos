@@ -1,0 +1,13 @@
+{
+  "shell_port": 49133,
+  "iopub_port": 35247,
+  "stdin_port": 49403,
+  "control_port": 44085,
+  "hb_port": 54073,
+  "ip": "127.0.0.1",
+  "key": "255d3ae1-e7b9a1971b95950a43dff4fe",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/03_TeoriaDeFilas.ipynb"
+}

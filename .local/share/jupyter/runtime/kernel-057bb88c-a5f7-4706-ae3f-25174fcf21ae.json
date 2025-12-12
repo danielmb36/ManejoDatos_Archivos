@@ -1,0 +1,13 @@
+{
+  "shell_port": 50109,
+  "iopub_port": 48405,
+  "stdin_port": 51043,
+  "control_port": 38763,
+  "hb_port": 53837,
+  "ip": "127.0.0.1",
+  "key": "9d4a5de6-0e21f0f9d283b47602f91153",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/RegresionLineal/RegresionLinealSimple.ipynb"
+}

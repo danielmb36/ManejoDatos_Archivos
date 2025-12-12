@@ -1,0 +1,13 @@
+{
+  "shell_port": 56921,
+  "iopub_port": 42079,
+  "stdin_port": 47761,
+  "control_port": 49697,
+  "hb_port": 58839,
+  "ip": "127.0.0.1",
+  "key": "36989c62-7dc1932fb7769a61992af0ed",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/03_AlgoritmosBusqueda/05_TablasDeDispersion/05_TablasHash.ipynb"
+}

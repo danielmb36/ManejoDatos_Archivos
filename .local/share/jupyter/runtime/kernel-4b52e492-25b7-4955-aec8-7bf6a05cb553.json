@@ -1,0 +1,13 @@
+{
+  "shell_port": 60191,
+  "iopub_port": 38551,
+  "stdin_port": 40297,
+  "control_port": 45607,
+  "hb_port": 60717,
+  "ip": "127.0.0.1",
+  "key": "828876a0-76be3448051dd989dfaa1396",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/Tarea5/Tarea5.ipynb"
+}

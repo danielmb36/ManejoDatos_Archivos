@@ -1,0 +1,13 @@
+{
+  "shell_port": 43375,
+  "iopub_port": 48637,
+  "stdin_port": 53005,
+  "control_port": 54515,
+  "hb_port": 44499,
+  "ip": "127.0.0.1",
+  "key": "b7f2ea72-5fffce69e883b37fba1ce3ca",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/00_Introduccion/02_TorresHanoi.ipynb"
+}

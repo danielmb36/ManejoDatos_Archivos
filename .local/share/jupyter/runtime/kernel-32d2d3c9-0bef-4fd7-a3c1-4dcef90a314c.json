@@ -1,0 +1,13 @@
+{
+  "shell_port": 37299,
+  "iopub_port": 60115,
+  "stdin_port": 37763,
+  "control_port": 47059,
+  "hb_port": 42919,
+  "ip": "127.0.0.1",
+  "key": "d7c67d71-7ecab13b5b29676183bb618d",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI respaldo/03_AlgoritmosBusqueda/02_BusquedaBinaria/01_BusquedaBinaria.ipynb"
+}

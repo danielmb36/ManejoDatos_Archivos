@@ -1,0 +1,13 @@
+{
+  "shell_port": 58371,
+  "iopub_port": 35749,
+  "stdin_port": 58263,
+  "control_port": 36141,
+  "hb_port": 53525,
+  "ip": "127.0.0.1",
+  "key": "216a8bc7-aa695298e6c7c140b5365258",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/Erick/ejercicios.ipynb"
+}

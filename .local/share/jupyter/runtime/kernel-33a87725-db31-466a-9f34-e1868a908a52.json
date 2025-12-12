@@ -1,0 +1,13 @@
+{
+  "shell_port": 44475,
+  "iopub_port": 33383,
+  "stdin_port": 47693,
+  "control_port": 54169,
+  "hb_port": 35797,
+  "ip": "127.0.0.1",
+  "key": "65210f45-00800fe0574b4053f24ec43e",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/02_AlgoritmosOrdenamiento/02_MergeQuick/01_MergeQuick.ipynb"
+}

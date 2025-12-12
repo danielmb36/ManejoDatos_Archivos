@@ -1,0 +1,13 @@
+{
+  "base_url": "/hubfc/user/danielmb36@ciencias.unam.mx/",
+  "hostname": "0.0.0.0",
+  "password": false,
+  "pid": 7,
+  "port": 8888,
+  "root_dir": "/home/jovyan",
+  "secure": false,
+  "sock": "",
+  "token": "11412eb7018e41b58aed3f66344d3f5a",
+  "url": "http://jupyter-danielmb36-40ciencias-2eunam-2emx:8888/hubfc/user/danielmb36@ciencias.unam.mx/",
+  "version": "2.8.0"
+}

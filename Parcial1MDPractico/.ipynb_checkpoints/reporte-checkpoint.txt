@@ -1,0 +1,5 @@
+Nombre Algoritmo       10 datos
+Quick               2.36034e-05
+Quick               0.000262737
+Quick               0.0011394
+Quick               0.0104706

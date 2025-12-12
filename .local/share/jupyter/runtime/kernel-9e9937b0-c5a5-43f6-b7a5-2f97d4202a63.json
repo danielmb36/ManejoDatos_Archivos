@@ -1,0 +1,13 @@
+{
+  "shell_port": 37681,
+  "iopub_port": 34333,
+  "stdin_port": 51245,
+  "control_port": 39785,
+  "hb_port": 60415,
+  "ip": "127.0.0.1",
+  "key": "3afe8041-15658ef394bad5bb15096fbc",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/02_SimulacionProbabilidad.ipynb"
+}

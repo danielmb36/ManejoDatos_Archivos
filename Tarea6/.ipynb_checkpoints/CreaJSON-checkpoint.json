@@ -1,0 +1,54 @@
+{
+    "alumnos": [
+        {
+            "Nombre": "Peter",
+            "Tutor": "Mario Molina",
+            "Especialidad": "actuaria"
+        },
+        {
+            "Nombre": "Pedro",
+            "Tutor": "Miguel de Icaza",
+            "Especialidad": "ciencias de la computacion"
+        },
+        {
+            "Nombre": "Sonia",
+            "Tutor": "Miguel de Icaza",
+            "Especialidad": "ciencias de la computacion"
+        },
+        {
+            "Nombre": "Alvaro",
+            "Tutor": "Isaac Newton",
+            "Especialidad": "matematicas"
+        },
+        {
+            "Nombre": "Alfa",
+            "Tutor": "Isaac Newton",
+            "Especialidad": "matematicas"
+        },
+        {
+            "Nombre": "Almendra",
+            "Tutor": "Charles Darwin",
+            "Especialidad": "biologia"
+        },
+        {
+            "Nombre": "Gisel",
+            "Tutor": "Charles Darwin",
+            "Especialidad": "biologia"
+        },
+        {
+            "Nombre": "Mike",
+            "Tutor": "Mark Musk",
+            "Especialidad": "ciencia de datos"
+        },
+        {
+            "Nombre": "Canek",
+            "Tutor": "Mark Musk",
+            "Especialidad": "ciencia de datos"
+        },
+        {
+            "Nombre": "Arturo",
+            "Tutor": "Mark Musk",
+            "Especialidad": "ciencia de datos"
+        }
+    ]
+}

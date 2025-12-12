@@ -1,0 +1,13 @@
+{
+  "shell_port": 47737,
+  "iopub_port": 45695,
+  "stdin_port": 35353,
+  "control_port": 38911,
+  "hb_port": 38097,
+  "ip": "127.0.0.1",
+  "key": "45ba446d-da33bc10b64b716262827eaa",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/MACTI-manejodatos/04_Simulacion/06_FractalesCUDA.ipynb"
+}
